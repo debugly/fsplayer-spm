@@ -5,8 +5,8 @@ import PackageDescription
 let package = Package(
     name: "FSPlayer",
     platforms: [
-        .macOS(.v10_11),
-        .iOS(.v11),
+        .macOS(.v10_14),
+        .iOS(.v12),
         .tvOS(.v12)
     ],
     products: [
