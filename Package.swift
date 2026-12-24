@@ -22,8 +22,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FSPlayer",
-            url: "https://github.com/debugly/fsplayer/releases/download/1.2.0-beta-1/FSPlayer.zip",
-            checksum: "e8b32e753a19d2e59420111ae937bf14601cc86b1d98eb4d083559ebfdac04ea"
+            url: "https://github.com/debugly/fsplayer/releases/download/1.2.0-beta-2/FSPlayer.zip",
+            checksum: "bdffb10d4894cf8c0508cbd968fabe601b67ac922da740d72efc061e4dd70c49"
         )
     ]
 )
